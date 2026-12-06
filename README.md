@@ -110,6 +110,7 @@ A curated list of RISC-V SoCs, available as open sources.
 
 - [Icicle](https://github.com/grahamedgecombe/icicle) - 32-bit RISC-V system on chip for iCE40 HX8K, iCE40 UP5K and ECP5 FPGAs.
 - [Iob-SoC](https://github.com/IObundle/iob-soc) - Template for building RISC-V-based SoCs using open-source tools.
+- [OnionSoC](https://github.com/oniondas/Onion-SOC) - RV32IM microcontroller SoC in SystemVerilog with caches, AXI4, DMA, JTAG debug and packed SIMD, running on an Artix-7 board.
 - [PicoSoC](https://github.com/cliffordwolf/picorv32/tree/master/picosoc) - Simple example SoC using PicoRV32.
 - [Raven](https://github.com/efabless/raven-picorv32) - ASIC implementation of the PicoSoC PicoRV32.
 - [Riscy SoC](https://github.com/AleksandarKostovic/Riscy-SoC) - RISC-V SoC implementation targeting Xilinx FPGAs.
