@@ -114,6 +114,7 @@ A curated list of RISC-V SoCs, available as open sources.
 - [Raven](https://github.com/efabless/raven-picorv32) - ASIC implementation of the PicoSoC PicoRV32.
 - [Riscy SoC](https://github.com/AleksandarKostovic/Riscy-SoC) - RISC-V SoC implementation targeting Xilinx FPGAs.
 - [Shakti SoC](https://gitlab.com/shaktiproject/cores/shakti-soc) - Complete SoC built around the Shakti RISC-V processor family from IIT Madras.
+- [Insper-RISC-V](https://github.com/insper-riscv/Insper-RISC-V) - Modular RV32I/E SoC in VHDL with simulation and FPGA platforms, from Insper, Brazil.
 
 ## Open Source Toolchains
 
