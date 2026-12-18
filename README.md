@@ -171,6 +171,7 @@ Open source Emulators and Simulators for designing and testing RISC-V systems.
 - [RISC-V Formal](https://github.com/SymbioticEDA/riscv-formal) - Open-source formal verification framework for RISC-V processors.
 - [RISC-V Tests](https://github.com/riscv/riscv-tests) - Unit tests for RISC-V processors.
 - [RISC-V Torture](https://github.com/ucb-bar/riscv-torture) - Random torture test generator for RISC-V processors.
+- [Silicon-Verdict](https://github.com/nazeeh111/Silicon-Verdict) - Open test chip and pre-silicon benchmark for checking whether circuit optimization rankings survive fabrication.
 - [UVM](https://github.com/SymbiFlow/uvm) - Universal Verification Methodology (UVM) library for open-source EDA flows.
 
 ## Hardware
