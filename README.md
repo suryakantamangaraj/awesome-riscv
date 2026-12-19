@@ -41,6 +41,7 @@ Open source implementations of the RISC-V architecture.
 
 Open source RISC-V cores with proper documentation.
 
+- [aRVern](https://github.com/Arvern-Silicon/arvern) - Configurable RV32I/E core in plain Verilog-2001 with AHB-Lite, Debug 1.0 and PMP; passes ACT4, and runs Doom on a Tang Console 138K.
 - [bigPULP](https://github.com/pulp-platform/bigpulp) - Big version of the PULP platform with large cluster configurations for HPC workloads.
 - [biRISC-V](https://github.com/ultraembedded/biriscv) - 32-bit dual-issue in-order RISC-V CPU.
 - [BOOM](https://github.com/riscv-boom/riscv-boom) - Berkeley Out-of-Order RISC-V Processor.
@@ -108,6 +109,7 @@ Open source RISC-V cores with proper documentation.
 
 A curated list of RISC-V SoCs, available as open sources.
 
+- [aRVern SoC](https://github.com/Arvern-Silicon/arvern-soc) - Reference SoCs for the aRVern core, from a Tang Console 138K game console that runs Doom (HDMI, SDRAM, USB, audio, microSD) to a DE0-Nano-SoC system and ASIC trial flows, with prebuilt bitstreams.
 - [Icicle](https://github.com/grahamedgecombe/icicle) - 32-bit RISC-V system on chip for iCE40 HX8K, iCE40 UP5K and ECP5 FPGAs.
 - [Iob-SoC](https://github.com/IObundle/iob-soc) - Template for building RISC-V-based SoCs using open-source tools.
 - [PicoSoC](https://github.com/cliffordwolf/picorv32/tree/master/picosoc) - Simple example SoC using PicoRV32.
