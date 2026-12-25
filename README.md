@@ -222,6 +222,7 @@ Resources to help you make your own designs.
 - [CHISEL Cheatsheet](https://github.com/freechipsproject/chisel-cheatsheet) - Quick-reference cheatsheet for the Chisel hardware design language.
 - [Ripes Wiki](https://github.com/mortbopet/Ripes/wiki/Ripes-Introduction) - Official wiki and introduction for the Ripes RISC-V visual simulator.
 - [RISCV-FS](https://github.com/mrLSD/riscv-fs) - RISC-V formal ISA Specification.
+- [RISC-V Instruction Set Reference Card](https://riscvlinux.com/riscv-card) - Interactive reference card for RV32I/RV64I instructions, extensions, and calling conventions.
 
 ### Papers and Publications
 
