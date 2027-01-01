@@ -161,6 +161,7 @@ Open source Emulators and Simulators for designing and testing RISC-V systems.
 - [Venus](https://venus.cs61c.org/) - Browser-based RV32 assembler and runtime simulator used in UC Berkeley's CS 61C course; ideal for beginners.
 - [Verilator](https://github.com/verilator/verilator) - Fastest Verilog/SystemVerilog simulator.
 - [WebRISC-V](https://github.com/Mariotti94/WebRISC-V) - Web-based graphical pipelined datapath simulation environment built for the RISC-V.
+- [rv32cuda](https://github.com/MadlyFX/rv32im-cuda-vm) - Batched RV32IM interpreter in one CUDA kernel that runs millions of small VMs per second.
 
 ### Verification and Testing Environment
 
